@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.schemathesis/
+results/
+data/bloodmnist.npz
+lab_a/blood_cnn.npz
+*_stats.csv
+*_stats_history.csv
+*_failures.csv
+*_exceptions.csv
+report.html
+aws-load-test.zip
+.env

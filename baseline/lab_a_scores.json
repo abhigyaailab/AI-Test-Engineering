@@ -1,0 +1,31 @@
+{
+  "pass_rate": 74.0,
+  "hit_rate": 75.0,
+  "mrr": 0.725,
+  "citation_rate": 70.0,
+  "correct_refusals": 90.0,
+  "unstable_questions": [],
+  "failures_by_stage": {
+    "search": 10,
+    "writing": 2,
+    "citation": 0,
+    "should refuse": 1
+  },
+  "topics": {
+    "ADM": 100.0,
+    "APT": 57.1,
+    "BIL": 75.0,
+    "CAF": 66.7,
+    "CMP": 100.0,
+    "DIS": 100.0,
+    "INS": 100.0,
+    "LAB": 50.0,
+    "LNG": 50.0,
+    "LOS": 50.0,
+    "PRK": 100.0,
+    "REC": 75.0,
+    "REF": 75.0,
+    "TEL": 100.0,
+    "VIS": 50.0
+  }
+}

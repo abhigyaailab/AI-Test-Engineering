@@ -1,0 +1,33 @@
+name: quality
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env: { PYTHONPATH: . }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r requirements.txt
+      - name: Start Lab A
+        run: |
+          uvicorn lab_a.app:app --port 8000 &
+          for i in $(seq 60); do curl -sf localhost:8000/health && break; sleep 1; done
+      - run: pytest -q
+      - name: Compare answers with the accepted scores
+        run: |
+          python scripts/run_eval.py --out results/new
+          python scripts/compare.py baseline/lab_a_scores.json results/new/scores.json
+      - name: Short load test
+        run: >
+          locust -f modules/08-09-locust/locustfile.py --headless -u 20 -r 5 -t 60s
+          --host http://localhost:8000 --html report.html --only-summary
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: load-report, path: report.html }
+      - name: Check that Lab B still starts (stand-in model, no quality measured)
+        run: |
+          uvicorn tools.fake_ollama:app --port 11434 &
+          uvicorn lab_b.app:app --port 8100 &
+          for i in $(seq 60); do curl -sf localhost:8100/health && break; sleep 1; done
+          python scripts/run_eval.py --base http://localhost:8100 --limit 5 --out results/wiring

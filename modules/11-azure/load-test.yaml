@@ -1,0 +1,15 @@
+# Azure Load Testing configuration. Written from Microsoft's reference; not yet run on Azure.
+version: v0.1
+testId: hospital-practice
+displayName: Hospital practice API
+testType: Locust
+testPlan: ../08-09-locust/locustfile.py
+engineInstances: 1
+properties:
+  userPropertyFile: locust.conf
+failureCriteria:
+  - p95(response_time_ms) > 1500
+  - percentage(error) > 1
+autoStop:
+  errorPercentage: 50
+  timeWindow: 60

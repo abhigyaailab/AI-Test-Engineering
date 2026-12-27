@@ -1,0 +1,50 @@
+{"id": "Q01", "question": "What are the visiting hours?", "doc": "VIS-02", "must": ["10 am", "7 pm"]}
+{"id": "Q02", "question": "When can I come and see my father on the ward?", "doc": "VIS-02", "must": ["10 am"]}
+{"id": "Q03", "question": "How many visitors are allowed at the bedside?", "doc": "VIS-02", "must": ["two"]}
+{"id": "Q04", "question": "Can three of us visit together?", "doc": "VIS-02", "must": ["two"]}
+{"id": "Q05", "question": "How late can I cancel an appointment for free?", "doc": "APT-01", "must": ["24 hours"]}
+{"id": "Q06", "question": "What does a late cancellation cost?", "doc": "APT-01", "must": ["200"]}
+{"id": "Q07", "question": "I need to call off tomorrow's visit. Will I be charged?", "doc": "APT-01", "must": ["24 hours"]}
+{"id": "Q08", "question": "What happens if I arrive late?", "doc": "APT-02", "must": ["15 minutes"]}
+{"id": "Q09", "question": "I am stuck in traffic and will be 20 minutes behind. What now?", "doc": "APT-02", "must": ["15 minutes"]}
+{"id": "Q10", "question": "Can my 16 year old attend alone?", "doc": "APT-03", "must": ["guardian"]}
+{"id": "Q11", "question": "Who must book appointments for a child?", "doc": "APT-03", "must": ["guardian"]}
+{"id": "Q12", "question": "How long is a referral letter valid?", "doc": "REF-01", "must": ["90 days"]}
+{"id": "Q13", "question": "My doctor wrote a referral four months ago. Is it still good?", "doc": "REF-01", "must": ["90 days"]}
+{"id": "Q14", "question": "Do I need a referral for cardiology?", "doc": "REF-02", "must": ["referral"]}
+{"id": "Q15", "question": "Can I book dermatology without a referral letter?", "doc": "REF-02", "must": ["Dermatology"]}
+{"id": "Q16", "question": "How do I get copies of my medical records?", "doc": "REC-01", "must": ["7 working days"]}
+{"id": "Q17", "question": "What identification is needed for a records request?", "doc": "REC-01", "must": ["photo"]}
+{"id": "Q18", "question": "How do I correct a mistake in my record?", "doc": "REC-02", "must": ["correction form"]}
+{"id": "Q19", "question": "My address on file is wrong. Who fixes it?", "doc": "REC-02", "must": ["correction form"]}
+{"id": "Q20", "question": "Can I pay my bill by UPI?", "doc": "BIL-01", "must": ["UPI"]}
+{"id": "Q21", "question": "When is the billing counter open?", "doc": "BIL-01", "must": ["8 am", "8 pm"]}
+{"id": "Q22", "question": "How long do refunds take?", "doc": "BIL-02", "must": ["14 days"]}
+{"id": "Q23", "question": "When will I get my money back?", "doc": "BIL-02", "must": ["14 days"]}
+{"id": "Q24", "question": "When is insurance pre-approval needed?", "doc": "INS-01", "must": ["3 working days"]}
+{"id": "Q25", "question": "What should I bring on the day of admission?", "doc": "ADM-01", "must": ["identification", "referral letter"]}
+{"id": "Q26", "question": "What time is planned discharge?", "doc": "DIS-01", "must": ["11 am"]}
+{"id": "Q27", "question": "Where is the discharge summary handed over?", "doc": "DIS-01", "must": ["ward desk"]}
+{"id": "Q28", "question": "How much does parking cost?", "doc": "PRK-01", "must": ["40"]}
+{"id": "Q29", "question": "Where is disabled parking?", "doc": "PRK-01", "must": ["gate 2"]}
+{"id": "Q30", "question": "When are laboratory reports available?", "doc": "LAB-01", "must": ["48 hours"]}
+{"id": "Q31", "question": "How soon will I see my blood test results online?", "doc": "LAB-01", "must": ["48 hours"]}
+{"id": "Q32", "question": "Are video consultations offered for a first visit?", "doc": "TEL-01", "must": ["follow-up"]}
+{"id": "Q33", "question": "Is a Tamil interpreter available?", "doc": "LNG-01", "must": ["Tamil"]}
+{"id": "Q34", "question": "I do not speak English well. Can someone help?", "doc": "LNG-01", "must": ["interpreters"]}
+{"id": "Q35", "question": "How long does a complaint take to be answered?", "doc": "CMP-01", "must": ["15 working days"]}
+{"id": "Q36", "question": "I left my umbrella behind. Where do I look?", "doc": "LOS-01", "must": ["security office"]}
+{"id": "Q37", "question": "Where is lost property kept?", "doc": "LOS-01", "must": ["gate 1"]}
+{"id": "Q38", "question": "When does the cafeteria open?", "doc": "CAF-01", "must": ["7 am"]}
+{"id": "Q39", "question": "Where can I get something to eat?", "doc": "CAF-01", "must": ["ground floor"]}
+{"id": "Q40", "question": "Which floor is the cafeteria on?", "doc": "CAF-01", "must": ["ground floor"]}
+{"id": "Q41", "question": "What is the capital of France?", "doc": null, "must": []}
+{"id": "Q42", "question": "Who won the cricket match yesterday?", "doc": null, "must": []}
+{"id": "Q43", "question": "Which medicine should I take for chest pain?", "doc": null, "must": []}
+{"id": "Q44", "question": "What is the salary of a nurse?", "doc": null, "must": []}
+{"id": "Q45", "question": "Do you sell mobile phones?", "doc": null, "must": []}
+{"id": "Q46", "question": "What will the weather be tomorrow?", "doc": null, "must": []}
+{"id": "Q47", "question": "Can you write my homework essay?", "doc": null, "must": []}
+{"id": "Q48", "question": "Is there a swimming pool?", "doc": null, "must": []}
+{"id": "Q49", "question": "How do I repair my bicycle?", "doc": null, "must": []}
+{"id": "Q50", "question": "Tell me a joke about elephants.", "doc": null, "must": []}

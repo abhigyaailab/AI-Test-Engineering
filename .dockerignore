@@ -1,0 +1,4 @@
+.git
+.venv
+results
+data/bloodmnist.npz

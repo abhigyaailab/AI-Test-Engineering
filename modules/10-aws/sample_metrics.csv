@@ -1,0 +1,7 @@
+minute,Invocations,InvocationClientErrors,InvocationServerErrors,InvocationThrottles,InputTokenCount,OutputTokenCount,TimeToFirstToken_p95_ms
+1,600,3,0,0,900000,180000,620
+2,1180,6,1,0,1770000,354000,680
+3,1710,8,1,40,2565000,513000,910
+4,1790,9,2,610,2685000,537000,1480
+5,1805,9,2,1240,2707500,541500,1690
+6,900,4,0,0,1350000,270000,640
